@@ -7,6 +7,11 @@ dd {
     display: flex;
     align-items: center;
 }
+.news-scroll {
+    max-height: 400px;
+    overflow-y: scroll;
+    padding-right: 10px;
+}
 dt {
     margin-top: 5px;
 }

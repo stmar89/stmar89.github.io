@@ -1,15 +1,20 @@
 ### This is a list of tips and tricks, mostly for my own use ###
 
-* The file package/Aggregate/MonStgElt/strings.m contains a bunch of instrinsics useful to manipulate text strings MonStgElt that are not in the online handbook:
-- StripWhiteSpace -- it removes the following characters ","\n","\r","\t"
+* The file package/Aggregate/MonStgElt/strings.m contains a bunch of intrinsics useful for manipulating MonStgElt text strings that are not in the online handbook:
+- StripWhiteSpace -- removes the following characters: ",", "\n", "\r", "\t"
 - SubstituteString(S,T,R) -- replaces every occurrence of T in the string S with R
-- Join(S,x) -- Concatenates the strings in S, using deliminator x
-- see also LTrim, RTrim, Trim, CollateWhiteSpace, StringToLower, StringToUpper
+- Join(S,x) -- concatenates the strings in S using delimiter x
+- LTrim(S) -- removes all white space from the start of S
+- RTrim(S) -- removes all white space from the end of S
+- Trim(S) -- removes all white space from the start and end of S; Trim(S,R) removes every character occurring in R from both ends of S
+- CollateWhiteSpace(S) -- trims S and replaces each run of internal white space with a single space
+- StringToLower(S) -- converts all letters in S to lowercase
+- StringToUpper(S) -- converts all letters in S to uppercase
 
-* Use XXX:Maximal; locate the code of the intrinsic XXX. If will print the path to the .m file in the installation folder with the code, or no path if XXX is in the kernel.
+* Use XXX:Maximal; to locate the code of the intrinsic XXX. It will print the path to the .m file in the installation folder containing the code, or no path if XXX is in the kernel.
 
-* When developing a package use SetWarnIntrinsicOverride(true);
+* When developing a package, use SetWarnIntrinsicOverride(true);
 
-* Pipe has a `parallel' version
+* Pipe has a `parallel` version.
 
-* SetColumn(0) will remove the constrain on how many columns are printed on screen.
+* SetColumn(0) will remove the constraint on how many columns are printed on screen.
